@@ -1,0 +1,754 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|d:\\downloads\\winform.net-main\\winform.net-main\\gui\\formtrangchu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formtrangchu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|d:\\downloads\\winform.net-main\\winform.net-main\\gui\\formquanly.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formquanly.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|d:\\downloads\\winform.net-main\\winform.net-main\\gui\\formtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|d:\\downloads\\winform.net-main\\winform.net-main\\gui\\formquanly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formquanly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formquanly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formquanly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formnhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formnhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formchitietphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formchitietphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formchitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formchitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formcanhan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formcanhan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formbanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formbanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C40A024-AD5D-4FDA-8A39-91BAC7E6492F}|BUS\\BUS.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\bus\\xemaybus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C40A024-AD5D-4FDA-8A39-91BAC7E6492F}|BUS\\BUS.csproj|solutionrelative:bus\\xemaybus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3417797-F6DA-4420-BDC0-DE0D464907B8}|DTO\\DTO.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\dto\\xemay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3417797-F6DA-4420-BDC0-DE0D464907B8}|DTO\\DTO.csproj|solutionrelative:dto\\xemay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C40A024-AD5D-4FDA-8A39-91BAC7E6492F}|BUS\\BUS.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\bus\\nhaphangbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C40A024-AD5D-4FDA-8A39-91BAC7E6492F}|BUS\\BUS.csproj|solutionrelative:bus\\nhaphangbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formchitietphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formchitietphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formbanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formbanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{694C85E3-98F7-41CB-9AE0-0814A9D81077}|DAO\\DAO.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\dao\\nhanviendao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{694C85E3-98F7-41CB-9AE0-0814A9D81077}|DAO\\DAO.csproj|solutionrelative:dao\\nhanviendao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C40A024-AD5D-4FDA-8A39-91BAC7E6492F}|BUS\\BUS.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\bus\\nhanvienbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C40A024-AD5D-4FDA-8A39-91BAC7E6492F}|BUS\\BUS.csproj|solutionrelative:bus\\nhanvienbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formcanhan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formcanhan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formquanlyphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formquanlyphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C40A024-AD5D-4FDA-8A39-91BAC7E6492F}|BUS\\BUS.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\bus\\baocaobus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C40A024-AD5D-4FDA-8A39-91BAC7E6492F}|BUS\\BUS.csproj|solutionrelative:bus\\baocaobus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\gui\\formbanhang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C033D47-FE4E-44CE-BD4B-F70243B3C6A6}|GUI\\GUI.csproj|solutionrelative:gui\\formbanhang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6d52cee1-a15c-42fd-8d30-faacc8d1dd02}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormTrangChu.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormTrangChu.cs",
+              "RelativeDocumentMoniker": "GUI\\FormTrangChu.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormTrangChu.cs [Design]",
+              "RelativeToolTip": "GUI\\FormTrangChu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T04:48:39.571Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormQuanLy.Designer.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormQuanLy.Designer.cs",
+              "RelativeDocumentMoniker": "GUI\\FormQuanLy.Designer.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormQuanLy.Designer.cs",
+              "RelativeToolTip": "GUI\\FormQuanLy.Designer.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAuwDIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T04:35:06.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormNhapHang.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormNhapHang.cs",
+              "RelativeDocumentMoniker": "GUI\\FormNhapHang.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormNhapHang.cs [Design]",
+              "RelativeToolTip": "GUI\\FormNhapHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T18:29:40.514Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormNhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormNhanVien.cs",
+              "RelativeDocumentMoniker": "GUI\\FormNhanVien.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormNhanVien.cs [Design]",
+              "RelativeToolTip": "GUI\\FormNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T18:28:52.827Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormTrangChu.Designer.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormTrangChu.Designer.cs",
+              "RelativeDocumentMoniker": "GUI\\FormTrangChu.Designer.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormTrangChu.Designer.cs",
+              "RelativeToolTip": "GUI\\FormTrangChu.Designer.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAJcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:12:40.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormQuanLy.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormQuanLy.cs",
+              "RelativeDocumentMoniker": "GUI\\FormQuanLy.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormQuanLy.cs [Design]",
+              "RelativeToolTip": "GUI\\FormQuanLy.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T04:58:06.207Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormTrangChu.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormTrangChu.cs",
+              "RelativeDocumentMoniker": "GUI\\FormTrangChu.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormTrangChu.cs",
+              "RelativeToolTip": "GUI\\FormTrangChu.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAqwC8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T06:52:38.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormKhachHang.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormKhachHang.cs",
+              "RelativeDocumentMoniker": "GUI\\FormKhachHang.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormKhachHang.cs [Design]",
+              "RelativeToolTip": "GUI\\FormKhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T17:22:58.275Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormNhaCungCap.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormNhaCungCap.cs",
+              "RelativeDocumentMoniker": "GUI\\FormNhaCungCap.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormNhaCungCap.cs [Design]",
+              "RelativeToolTip": "GUI\\FormNhaCungCap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T18:28:16.001Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormQuanLy.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormQuanLy.cs",
+              "RelativeDocumentMoniker": "GUI\\FormQuanLy.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormQuanLy.cs",
+              "RelativeToolTip": "GUI\\FormQuanLy.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T17:31:19.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormDoiMatKhau.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormDoiMatKhau.cs",
+              "RelativeDocumentMoniker": "GUI\\FormDoiMatKhau.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormDoiMatKhau.cs [Design]",
+              "RelativeToolTip": "GUI\\FormDoiMatKhau.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T05:41:31.894Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormDangNhap.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormDangNhap.cs",
+              "RelativeDocumentMoniker": "GUI\\FormDangNhap.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormDangNhap.cs [Design]",
+              "RelativeToolTip": "GUI\\FormDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T17:26:43.651Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormChiTietPhieuNhap.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormChiTietPhieuNhap.cs",
+              "RelativeDocumentMoniker": "GUI\\FormChiTietPhieuNhap.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormChiTietPhieuNhap.cs [Design]",
+              "RelativeToolTip": "GUI\\FormChiTietPhieuNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T18:27:10.386Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormChiTietHoaDon.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormChiTietHoaDon.cs",
+              "RelativeDocumentMoniker": "GUI\\FormChiTietHoaDon.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormChiTietHoaDon.cs [Design]",
+              "RelativeToolTip": "GUI\\FormChiTietHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T18:25:03.109Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormCaNhan.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormCaNhan.cs",
+              "RelativeDocumentMoniker": "GUI\\FormCaNhan.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormCaNhan.cs [Design]",
+              "RelativeToolTip": "GUI\\FormCaNhan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T18:25:00.928Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FormBaoCao.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormBaoCao.cs",
+              "RelativeDocumentMoniker": "GUI\\FormBaoCao.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormBaoCao.cs [Design]",
+              "RelativeToolTip": "GUI\\FormBaoCao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T18:24:32.07Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormBanHang.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormBanHang.cs",
+              "RelativeDocumentMoniker": "GUI\\FormBanHang.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormBanHang.cs [Design]",
+              "RelativeToolTip": "GUI\\FormBanHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T18:24:06.544Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Admin.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\Admin.cs",
+              "RelativeDocumentMoniker": "GUI\\Admin.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\Admin.cs [Design]",
+              "RelativeToolTip": "GUI\\Admin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T17:57:22.558Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "XeMay.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\DTO\\XeMay.cs",
+              "RelativeDocumentMoniker": "DTO\\XeMay.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\DTO\\XeMay.cs",
+              "RelativeToolTip": "DTO\\XeMay.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T17:28:37.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormKhachHang.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormKhachHang.cs",
+              "RelativeDocumentMoniker": "GUI\\FormKhachHang.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormKhachHang.cs",
+              "RelativeToolTip": "GUI\\FormKhachHang.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAkwAcBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T17:20:33.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "XeMayBUS.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\BUS\\XeMayBUS.cs",
+              "RelativeDocumentMoniker": "BUS\\XeMayBUS.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\BUS\\XeMayBUS.cs",
+              "RelativeToolTip": "BUS\\XeMayBUS.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwCgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T02:22:53.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FormChiTietPhieuNhap.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormChiTietPhieuNhap.cs",
+              "RelativeDocumentMoniker": "GUI\\FormChiTietPhieuNhap.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormChiTietPhieuNhap.cs",
+              "RelativeToolTip": "GUI\\FormChiTietPhieuNhap.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowFkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T01:12:28.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "NhapHangBUS.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\BUS\\NhapHangBUS.cs",
+              "RelativeDocumentMoniker": "BUS\\NhapHangBUS.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\BUS\\NhapHangBUS.cs",
+              "RelativeToolTip": "BUS\\NhapHangBUS.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAwwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T01:13:14.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FormNhapHang.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormNhapHang.cs",
+              "RelativeDocumentMoniker": "GUI\\FormNhapHang.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormNhapHang.cs",
+              "RelativeToolTip": "GUI\\FormNhapHang.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAAwwMgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T18:29:44.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FormBanHang.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormBanHang.cs",
+              "RelativeDocumentMoniker": "GUI\\FormBanHang.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormBanHang.cs",
+              "RelativeToolTip": "GUI\\FormBanHang.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAkwFcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T18:44:19.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FormDangNhap.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormDangNhap.cs",
+              "RelativeDocumentMoniker": "GUI\\FormDangNhap.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormDangNhap.cs",
+              "RelativeToolTip": "GUI\\FormDangNhap.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwDMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T17:26:45.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\App.config",
+              "RelativeDocumentMoniker": "GUI\\App.config",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\App.config",
+              "RelativeToolTip": "GUI\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-11T16:07:53.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "NhanVienBUS.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\BUS\\NhanVienBus.cs",
+              "RelativeDocumentMoniker": "BUS\\NhanVienBus.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\BUS\\NhanVienBus.cs",
+              "RelativeToolTip": "BUS\\NhanVienBus.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwDAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T17:26:58.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FormDangKy.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormDangKy.cs",
+              "RelativeDocumentMoniker": "GUI\\FormDangKy.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormDangKy.cs",
+              "RelativeToolTip": "GUI\\FormDangKy.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T03:24:16.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\Program.cs",
+              "RelativeDocumentMoniker": "GUI\\Program.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\Program.cs",
+              "RelativeToolTip": "GUI\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T16:15:41.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "NhanVienDAO.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\DAO\\NhanVienDAO.cs",
+              "RelativeDocumentMoniker": "DAO\\NhanVienDAO.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\DAO\\NhanVienDAO.cs",
+              "RelativeToolTip": "DAO\\NhanVienDAO.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T17:28:49.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FormCaNhan.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormCaNhan.cs",
+              "RelativeDocumentMoniker": "GUI\\FormCaNhan.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormCaNhan.cs",
+              "RelativeToolTip": "GUI\\FormCaNhan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T05:39:52.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "HoaDon.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\HoaDon.cs",
+              "RelativeDocumentMoniker": "GUI\\HoaDon.cs",
+              "ToolTip": "C:\\Users\\Tam\\source\\repos\\QuanLyXeMay2\\GUI\\HoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T18:30:40.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FormDoiMatKhau.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormDoiMatKhau.cs",
+              "RelativeDocumentMoniker": "GUI\\FormDoiMatKhau.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormDoiMatKhau.cs",
+              "RelativeToolTip": "GUI\\FormDoiMatKhau.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAuwF0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T05:41:32.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "HoaDon.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\HoaDon.cs",
+              "RelativeDocumentMoniker": "GUI\\HoaDon.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\HoaDon.cs",
+              "RelativeToolTip": "GUI\\HoaDon.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAA1wKUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T18:30:42.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "FormQuanLyPhieuNhap.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormQuanLyPhieuNhap.cs",
+              "RelativeDocumentMoniker": "GUI\\FormQuanLyPhieuNhap.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormQuanLyPhieuNhap.cs",
+              "RelativeToolTip": "GUI\\FormQuanLyPhieuNhap.cs",
+              "ViewState": "AgIAADwBAAAAAAAAAAAUwFgBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T04:24:37.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BaoCaoBUS.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\BUS\\BaoCaoBUS.cs",
+              "RelativeDocumentMoniker": "BUS\\BaoCaoBUS.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\BUS\\BaoCaoBUS.cs",
+              "RelativeToolTip": "BUS\\BaoCaoBUS.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAkwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T03:41:50.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FormBaoCao.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormBaoCao.cs",
+              "RelativeDocumentMoniker": "GUI\\FormBaoCao.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormBaoCao.cs",
+              "RelativeToolTip": "GUI\\FormBaoCao.cs",
+              "ViewState": "AgIAABQBAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T03:41:33.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\Admin.cs",
+              "RelativeDocumentMoniker": "GUI\\Admin.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\Admin.cs",
+              "RelativeToolTip": "GUI\\Admin.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAowBUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T17:57:24.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "FormDangKy.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormDangKy.cs",
+              "RelativeDocumentMoniker": "GUI\\FormDangKy.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormDangKy.cs [Design]",
+              "RelativeToolTip": "GUI\\FormDangKy.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T18:28:08.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FormBanHang.Designer.cs",
+              "DocumentMoniker": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormBanHang.Designer.cs",
+              "RelativeDocumentMoniker": "GUI\\FormBanHang.Designer.cs",
+              "ToolTip": "D:\\Downloads\\WinForm.Net-main\\WinForm.Net-main\\GUI\\FormBanHang.Designer.cs",
+              "RelativeToolTip": "GUI\\FormBanHang.Designer.cs",
+              "ViewState": "AgIAADoBAAAAAAAAAAAMwEsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T18:43:28.088Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

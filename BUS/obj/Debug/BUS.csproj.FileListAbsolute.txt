@@ -1,0 +1,11 @@
+D:\Du an Winform\BUS\bin\Debug\BUS.dll
+D:\Du an Winform\BUS\bin\Debug\BUS.pdb
+D:\Du an Winform\BUS\bin\Debug\DAO.dll
+D:\Du an Winform\BUS\bin\Debug\DTO.dll
+D:\Du an Winform\BUS\bin\Debug\DAO.pdb
+D:\Du an Winform\BUS\bin\Debug\DTO.pdb
+D:\Du an Winform\BUS\obj\Debug\BUS.csproj.AssemblyReference.cache
+D:\Du an Winform\BUS\obj\Debug\BUS.csproj.CoreCompileInputs.cache
+D:\Du an Winform\BUS\obj\Debug\BUS.csproj.Up2Date
+D:\Du an Winform\BUS\obj\Debug\BUS.dll
+D:\Du an Winform\BUS\obj\Debug\BUS.pdb
